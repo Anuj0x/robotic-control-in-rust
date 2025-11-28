@@ -1,0 +1,49 @@
+[workspace]
+members = [
+    "robotic-control-kinematics",
+    "robotic-control-motion",
+    "robotic-control-hardware",
+    "robotic-control-core",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Thor Development Team"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/angellm/thor"
+
+[workspace.dependencies]
+# Core async runtime
+tokio = { version = "1.0", features = ["full"] }
+tokio-util = "0.7"
+
+# Math and numerics
+nalgebra = "0.32"
+num-traits = "0.2"
+num-derive = "0.4"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# Logging and error handling
+tracing = "0.1"
+tracing-subscriber = "0.3"
+thiserror = "1.0"
+anyhow = "1.0"
+
+# Command line interface
+clap = { version = "4.0", features = ["derive"] }
+
+# Testing
+proptest = "1.0"
+
+# WebAssembly support
+wasm-bindgen = "0.2"
+web-sys = "0.3"
+
+# Graphics (for simulation)
+wgpu = "0.18"
+winit = "0.29"
